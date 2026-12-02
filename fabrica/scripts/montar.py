@@ -27,8 +27,8 @@ if hasattr(sys.stdout, "reconfigure"):
 
 SR = 48000
 FORMATOS = {"vertical": (1080, 1920), "horizontal": (1920, 1080), "quadrado": (1080, 1080), "feed": (1080, 1350)}
-TEMA_PADRAO = {"fundo": "#0D1117", "fundo2": "#161B26", "texto": "#F4EFE6", "destaque": "#F2B544",
-               "alerta": "#E5484D", "ok": "#3DD68C", "suave": "#8B93A5"}
+TEMA_PADRAO = {"fundo": "#23282F", "fundo2": "#2D333B", "texto": "#F5F1EA", "destaque": "#E4572E",
+               "alerta": "#FF8A5B", "ok": "#5BC98A", "suave": "#9AA3AF"}
 KOKORO_URLS = {
     "kokoro-v1.0.onnx": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx",
     "voices.bin": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin",

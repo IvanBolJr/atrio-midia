@@ -14,6 +14,9 @@ Execução: todo dia, sozinha, sem aprovação do Ivan (decisão dele em 02/12/2
 9. `createScheduledPost`: blogId 7404846, Instagram REEL, `videoThumbnailUrl` = capa, `isAiGenerated:true`, data hoje às 12:00 (ou 18:00 se já passou das 11:30) America/Sao_Paulo, autoPublish true, draft false. Hashtags em `firstCommentText`.
 10. Aviso ao Ivan em 2 linhas: tema, hora, quantos posts restam na cota.
 
+## Visual
+Tema padrão = marca Átrio (grafite #23282F/#2D333B, coral #E4572E), definido em `TEMA_PADRAO` no `scripts/montar.py`. Autorizado pelo Ivan em 02/12/2026. Não volte ao dourado sem ele pedir.
+
 ## Regras de conteúdo (não negociáveis)
 Sem emoji. Sem "você sabia?". Sem promessa de resultado, depoimento, "o melhor", "garantido". Sem comparar concorrentes. Sem captar cliente (público: advogados). Jurisprudência só com tema e número do recurso. Legenda: gancho na linha 1, termina com pergunta ou "salve". A marca não mostra nome, rosto nem cidade do Ivan. Reel nunca é feito de slides de carrossel.
 
