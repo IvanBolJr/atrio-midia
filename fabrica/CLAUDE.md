@@ -30,7 +30,7 @@ Só renderize o vídeo completo uma vez por pedido: ajuste tudo nos quadros-chav
   "slug": "nome-do-video",
   "formato": "vertical",            // vertical 1080x1920 | horizontal 1920x1080 | quadrado | feed (1080x1350)
   "anuncio": false,                 // true = zona segura de anúncio (base 670px livre)
-  "voz": {"motor": "auto", "edge": "pt-BR-AntonioNeural", "kokoro": "pm_alex", "velocidade": 1.05},
+  "voz": {"motor": "auto", "edge": "pt-BR-AntonioNeural", "kokoro": "pm_santa", "velocidade": 1.05},
   "musica": {"estilo": "calmo", "volume": 0.3},   // calmo | energico | serio | nenhuma | {"arquivo": "musicas/x.mp3"}
   "transicao": "slide",             // slide | fade | wipe | flip | pushcut | nenhuma
   "marca": "@atriojur",
@@ -91,7 +91,7 @@ de listas e calendários, ding no CTA. Desligue com `"sfx_auto": false`.
   tempo exato de cada palavra) e cai para o Kokoro (offline) se falhar.
 - Microsoft pt-BR: `pt-BR-AntonioNeural`, `pt-BR-FranciscaNeural`, `pt-BR-ThalitaMultilingualNeural`
   (lista completa: `edge-tts --list-voices | findstr pt-BR`).
-- Kokoro pt-BR: `pm_alex`, `pm_santa` (masculinas), `pf_dora` (feminina).
+- Kokoro pt-BR (modelo completo fp32, escolha do Ivan: `pm_santa`): `pm_alex`, `pm_santa` (masculinas), `pf_dora` (feminina).
 - **Voz do próprio Ivan**: grave cada cena no celular, salve como `gravacoes/<nome>/cena0.m4a`,
   `cena1.m4a`... e use `"voz": {"motor": "gravacao"}`. A fala do roteiro precisa ser exatamente o
   que foi dito (é ela que vira a legenda).

@@ -48,10 +48,10 @@ if __name__ == "__main__":
     final = RAIZ / "saida" / (f"{nome}-rascunho.mp4" if a.rascunho else f"{nome}.mp4")
     nucleos = max(1, (os.cpu_count() or 2) - 1)
     run(["npx", "remotion", "render", "src/index.js", "Video", str(bruto), f"--props={a.timeline}", "--codec=h264",
-         "--crf=18", "--x264-preset=medium", "--audio-codec=aac", f"--concurrency={nucleos}"]
+         "--crf=12", "--x264-preset=slow", "--image-format=png", "--pixel-format=yuv420p", "--audio-codec=aac", f"--concurrency={nucleos}"]
         + (["--scale=0.5"] if a.rascunho else []) + chrome())
     run(ffmpeg() + ["-v", "error", "-y", "-i", str(bruto), "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
-                    "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", str(final)])
+                    "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-movflags", "+faststart", str(final)])
     bruto.unlink()
     # capa: o fim da primeira cena (gancho completo)
     c0 = tl["cenas"][0]

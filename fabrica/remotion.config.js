@@ -1,5 +1,5 @@
 import {Config} from '@remotion/cli/config';
 Config.setEntryPoint('./src/index.js');
-Config.setVideoImageFormat('jpeg');
-Config.setJpegQuality(92);
+Config.setVideoImageFormat('png');
+Config.setJpegQuality(100);
 Config.setOverwriteOutput(true);

@@ -30,7 +30,7 @@ FORMATOS = {"vertical": (1080, 1920), "horizontal": (1920, 1080), "quadrado": (1
 TEMA_PADRAO = {"fundo": "#0D1117", "fundo2": "#161B26", "texto": "#F4EFE6", "destaque": "#F2B544",
                "alerta": "#E5484D", "ok": "#3DD68C", "suave": "#8B93A5"}
 KOKORO_URLS = {
-    "kokoro.onnx": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx",
+    "kokoro-v1.0.onnx": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx",
     "voices.bin": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin",
 }
 # efeitos automáticos por tipo de cena (um por batida)
@@ -140,7 +140,7 @@ class Kokoro:
             if not (d / nome).exists():
                 print(f"baixando {nome} (primeira vez)...")
                 urllib.request.urlretrieve(url, d / nome)
-        self.k = K(str(d / "kokoro.onnx"), str(d / "voices.bin"))
+        self.k = K(str(d / "kokoro-v1.0.onnx"), str(d / "voices.bin"))
         self.voz, self.vel = voz, vel
 
     def falar(self, texto):
@@ -222,7 +222,7 @@ def escolher_motor(cfg, forcar):
             if motor == "edge":
                 raise
             print("edge-tts indisponível (", type(ex).__name__, ") -> usando Kokoro")
-    k = Kokoro(cfg.get("kokoro", "pm_alex"), vel)
+    k = Kokoro(cfg.get("kokoro", "pm_santa"), vel)
     print("voz: Kokoro", k.voz)
     return k
 
