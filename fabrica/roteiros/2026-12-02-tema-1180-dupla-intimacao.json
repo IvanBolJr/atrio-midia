@@ -1,0 +1,106 @@
+{
+  "slug": "2026-12-02-tema-1180-dupla-intimacao",
+  "formato": "vertical",
+  "fps": 30,
+  "voz": {
+    "motor": "auto",
+    "edge": "pt-BR-AntonioNeural",
+    "kokoro": "pm_alex",
+    "velocidade": 1.07
+  },
+  "musica": {
+    "estilo": "calmo",
+    "volume": 0.28,
+    "seed": 2
+  },
+  "transicao": "slide",
+  "marca": "@atriojur",
+  "legendas": true,
+  "pronuncia": {
+    "DJEN": "dê jota é ene",
+    "DJe": "dê jota é"
+  },
+  "fontes": [
+    "https://scon.stj.jus.br/SCON/GetPDFINFJ?edicao=0910",
+    "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11419.htm"
+  ],
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "fala": "Intimado duas vezes, no DJEN e no portal. {1}Qual prazo vale?",
+      "props": {
+        "linhas": [
+          "Duas",
+          "*intimações.*",
+          "Qual prazo vale?"
+        ]
+      },
+      "sfx": [
+        {
+          "som": "pop",
+          "em": 1
+        }
+      ]
+    },
+    {
+      "tipo": "citacao",
+      "fala": "A Corte Especial do STJ decidiu no Tema 1.180: {1}vale a intimação pelo portal eletrônico.",
+      "props": {
+        "tag": "STJ · Tema 1.180",
+        "ref": "Síntese da tese, julgada em 4/11/2026",
+        "texto": "Se há duas intimações, o prazo começa a contar pela intimação no portal eletrônico, conforme o art. 5º da Lei 11.419/2006.",
+        "destaque": "intimação no portal eletrônico"
+      }
+    },
+    {
+      "tipo": "comparacao",
+      "fala": "{1}A publicação no diário não abre outro prazo. {2}O prazo conta da intimação no portal, como manda o art. 5º da Lei 11.419.",
+      "props": {
+        "titulo": "Duas intimações, *um prazo*",
+        "esquerda": {
+          "titulo": "DJEN ou DJe",
+          "itens": [
+            "Não abre outro prazo"
+          ]
+        },
+        "direita": {
+          "titulo": "Portal",
+          "itens": [
+            "O prazo conta daqui"
+          ]
+        }
+      }
+    },
+    {
+      "tipo": "passos",
+      "fala": "E no portal vale a regra da lei. {1}Se abriu a intimação, está intimado naquele dia. {2}Não abriu em 10 dias corridos, a intimação acontece sozinha no fim desse prazo. {3}E consulta em dia não útil vale para o dia útil seguinte.",
+      "props": {
+        "tag": "Lei 11.419/2006, art. 5º",
+        "titulo": "Quando a intimação acontece",
+        "passos": [
+          {
+            "titulo": "Se abriu a intimação",
+            "texto": "intimado no dia da consulta"
+          },
+          {
+            "titulo": "Não abriu em 10 dias",
+            "texto": "intimado no fim dos 10 dias corridos do envio"
+          },
+          {
+            "titulo": "Consulta em dia não útil",
+            "texto": "vale o dia útil seguinte"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "cta",
+      "fala": "Salva esse vídeo e confere como o seu tribunal está contando os prazos.",
+      "props": {
+        "titulo": "Salve para a próxima intimação dupla",
+        "sub": "STJ, Tema 1.180",
+        "icone": "salvar"
+      }
+    }
+  ]
+}

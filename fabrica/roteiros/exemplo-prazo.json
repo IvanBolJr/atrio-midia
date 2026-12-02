@@ -1,0 +1,140 @@
+{
+  "slug": "exemplo-prazo",
+  "formato": "vertical",
+  "fps": 30,
+  "voz": {
+    "motor": "auto",
+    "edge": "pt-BR-AntonioNeural",
+    "kokoro": "pm_alex",
+    "velocidade": 1.05
+  },
+  "musica": {
+    "estilo": "calmo",
+    "volume": 0.3
+  },
+  "transicao": "slide",
+  "marca": "@atriojur",
+  "legendas": true,
+  "pronuncia": {},
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "fala": "15 dias de prazo {1}não são 15 dias corridos. {2}São úteis.",
+      "props": {
+        "linhas": [
+          "15 dias de prazo",
+          "~corridos~",
+          "*úteis.*"
+        ]
+      },
+      "sfx": [
+        {
+          "som": "pop",
+          "em": 2
+        }
+      ]
+    },
+    {
+      "tipo": "citacao",
+      "fala": "O art. 219 do CPC é direto: {1}na contagem em dias, só entram os dias úteis.",
+      "props": {
+        "tag": "Código de Processo Civil",
+        "ref": "Art. 219, CPC",
+        "texto": "Na contagem de prazo em dias, estabelecido por lei ou pelo juiz, computar-se-ão somente os dias úteis.",
+        "destaque": "somente os dias úteis"
+      }
+    },
+    {
+      "tipo": "lista",
+      "fala": "Ficam de fora: {1}sábados e domingos, {2}feriados, {3}e os dias sem expediente forense.",
+      "props": {
+        "tag": "Art. 216, CPC",
+        "titulo": "Não contam",
+        "icone": "x",
+        "itens": [
+          "Sábados e domingos",
+          "Feriados",
+          "Dias sem expediente forense"
+        ]
+      }
+    },
+    {
+      "tipo": "calendario",
+      "fala": "E o art. 224 exclui o dia do começo e inclui o do vencimento. {1}Intimado na segunda, um prazo de 5 dias vence na segunda seguinte.",
+      "props": {
+        "tag": "Art. 224, CPC",
+        "titulo": "Começo fora, *fim dentro*",
+        "rotulo": "Prazo de 5 dias úteis",
+        "passo": 11,
+        "rodape": "Exemplo simplificado. Confira a regra de início do prazo no seu caso.",
+        "dias": [
+          {
+            "l": "S",
+            "estado": "inicio",
+            "nota": "intimação"
+          },
+          {
+            "l": "T",
+            "n": 1
+          },
+          {
+            "l": "Q",
+            "n": 2
+          },
+          {
+            "l": "Q",
+            "n": 3
+          },
+          {
+            "l": "S",
+            "n": 4
+          },
+          {
+            "l": "S",
+            "estado": "fora"
+          },
+          {
+            "l": "D",
+            "estado": "fora"
+          },
+          {
+            "l": "S",
+            "n": 5,
+            "estado": "fim",
+            "nota": "vencimento"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "comparacao",
+      "fala": "{1}No CPC de 1973, o prazo corria direto. {2}Desde o CPC de 2015, só dia útil conta.",
+      "props": {
+        "titulo": "O que mudou",
+        "esquerda": {
+          "titulo": "CPC/1973",
+          "itens": [
+            "Prazo contínuo",
+            "Fim de semana contava"
+          ]
+        },
+        "direita": {
+          "titulo": "CPC/2015",
+          "itens": [
+            "Só dias úteis",
+            "Art. 219"
+          ]
+        }
+      }
+    },
+    {
+      "tipo": "cta",
+      "fala": "Salva esse vídeo, e manda pro colega que ainda conta prazo corrido.",
+      "props": {
+        "titulo": "Salve pra não perder prazo",
+        "sub": "e mande pro colega que ainda conta corrido",
+        "icone": "salvar"
+      }
+    }
+  ]
+}

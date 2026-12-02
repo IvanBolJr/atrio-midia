@@ -1,0 +1,8 @@
+numpy
+scipy
+soundfile
+num2words
+edge-tts
+kokoro-onnx
+sherpa-onnx
+pillow

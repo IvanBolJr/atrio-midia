@@ -1,0 +1,24 @@
+{
+  "slug": "teste-tipos",
+  "formato": "vertical",
+  "voz": {"motor": "kokoro", "kokoro": "pf_dora", "velocidade": 1.08},
+  "musica": {"estilo": "energico", "volume": 0.25},
+  "transicao": "pushcut",
+  "marca": "@atriojur",
+  "cenas": [
+    {"tipo": "titulo", "fala": "Organize a rotina inteira num app só. {1}Bancos, treino, agenda e leitura.",
+     "props": {"tag": "Diurna", "titulo": "Sua vida em *um app*", "sub": "Bancos, treino, agenda e leitura"}},
+    {"tipo": "celular", "fala": "Abra a tela inicial {1}e veja o dia todo de uma vez.",
+     "props": {"src": "demo-imgs/app.png", "titulo": "Tudo numa tela", "rolar": 0.35}},
+    {"tipo": "passos", "fala": "Começar é simples. {1}Baixe o app. {2}Conecte suas contas. {3}Defina suas metas.",
+     "props": {"tag": "Como começar", "titulo": "Em 3 passos", "passos": [{"titulo": "Baixe o app", "texto": "iPhone primeiro"}, {"titulo": "Conecte suas contas"}, {"titulo": "Defina suas metas"}]}},
+    {"tipo": "numero", "fala": "Em média, você gasta {1}40 minutos por dia pulando entre apps.",
+     "props": {"tag": "Exemplo ilustrativo", "valor": 40, "sufixo": " min", "rotulo": "por dia trocando de app"}},
+    {"tipo": "grafico", "fala": "Veja onde o tempo vai. {1}Redes sociais lideram.",
+     "props": {"tag": "Exemplo ilustrativo", "titulo": "Tempo por app", "sufixo": " min", "barras": [{"rotulo": "Redes sociais", "valor": 95, "destaque": true}, {"rotulo": "Banco", "valor": 12}, {"rotulo": "Agenda", "valor": 8}, {"rotulo": "Treino", "valor": 15}]}},
+    {"tipo": "imagem", "fala": "E à noite, um resumo do seu dia.",
+     "props": {"src": "demo-imgs/foto.jpg", "tag": "Resumo diário", "titulo": "Seu dia, *resumido*", "zoom": "in"}},
+    {"tipo": "cta", "fala": "Siga para acompanhar o lançamento.",
+     "props": {"titulo": "Siga para o lançamento", "icone": "seguir"}}
+  ]
+}

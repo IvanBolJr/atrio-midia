@@ -1,0 +1,8 @@
+node_modules/
+build/
+modelos/
+saida/
+public/*/
+!public/sfx/
+!public/exemplo-prazo/
+gravacoes/
