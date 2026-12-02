@@ -59,3 +59,5 @@ if __name__ == "__main__":
     run(["npx", "remotion", "still", "src/index.js", "Video", str(RAIZ / "saida" / f"{nome}-capa.jpg"), f"--frame={q}",
          f"--props={a.timeline}", "--image-format=jpeg"] + chrome())
     print("\npronto:", final)
+    if not a.rascunho:
+        run([sys.executable, "scripts/qa.py", str(final)])

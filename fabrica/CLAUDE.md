@@ -18,7 +18,7 @@ Responda sempre em português, com mensagens curtas.
      batida "CONFERIR" → mova a marca `{n}` ou reescreva a frase.
 4. **Prévia (opcional)**: `npx remotion studio --props=public/<nome>/timeline.json`
 5. **Render**: `python scripts/renderizar.py public/<nome>/timeline.json` (use `--rascunho` para testar rápido)
-   → `saida/<nome>.mp4` + `saida/<nome>-capa.jpg`.
+   → `saida/<nome>.mp4` + `saida/<nome>-capa.jpg`. No fim o `scripts/qa.py` confere resolução, 30 fps, h264/aac, duração, volume (-14 LUFS), pico, silêncio e capa; se reprovar, corrija e renderize de novo antes de publicar.
 6. Depois de entregar, apague `public/<nome>/` se não for mais editar (são arquivos grandes).
 
 Só renderize o vídeo completo uma vez por pedido: ajuste tudo nos quadros-chave antes.

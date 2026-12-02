@@ -56,7 +56,13 @@ def limpar_marcas(s):
 
 PRONUNCIA_PADRAO = {"art.": "artigo", "arts.": "artigos", "§": "parágrafo", "nº": "número", "n.º": "número",
                     "inc.": "inciso", "STF": "ésse tê éfe", "STJ": "ésse tê jóta", "TJRS": "tê jóta érre ésse",
-                    "OAB": "ó a bê", "INSS": "i ene ésse ésse", "x": "contra"}
+                    "OAB": "ó a bê", "INSS": "i ene ésse ésse", "x": "contra",
+                    "DJEN": "dê jota é ene", "DJe": "dê jota é", "CPC": "cê pê cê", "CF": "cê éfe", "CC": "cê cê",
+                    "CLT": "cê éle tê", "CNJ": "cê ene jota", "RPV": "érre pê vê", "TST": "tê ésse tê",
+                    "TRF": "tê érre éfe", "TRT": "tê érre tê", "TJ": "tê jota", "MP": "ême pê", "LGPD": "éle gê pê dê",
+                    "ADI": "a dê i", "ADPF": "a dê pê éfe", "REsp": "récurso especial", "AREsp": "agravo em récurso especial",
+                    "RE": "récurso extraordinário", "HC": "agá cê", "MS": "mandado de segurança", "PGM": "pê gê ême",
+                    "AGU": "a gê u", "PGFN": "pê gê éfe ene", "CDC": "cê dê cê"}
 
 
 def _extenso(n, ordinal=False):
