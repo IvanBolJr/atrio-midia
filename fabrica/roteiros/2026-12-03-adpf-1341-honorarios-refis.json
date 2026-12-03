@@ -1,0 +1,100 @@
+{
+  "slug": "2026-12-03-adpf-1341-honorarios-refis",
+  "formato": "vertical",
+  "fps": 30,
+  "voz": {
+    "motor": "auto",
+    "edge": "pt-BR-AntonioNeural",
+    "kokoro": "pm_santa",
+    "velocidade": 1.07
+  },
+  "musica": {
+    "estilo": "calmo",
+    "volume": 0.28,
+    "seed": 3
+  },
+  "transicao": "slide",
+  "marca": "@atriojur",
+  "legendas": true,
+  "pronuncia": {
+    "ADPF": "a dê pê éfe",
+    "Refis": "Réfis"
+  },
+  "fontes": [
+    "https://noticias.stf.jus.br/postsnoticias/stf-invalida-lei-que-dispensava-pagamento-de-honorarios-a-procuradores-municipais/"
+  ],
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "fala": "Lei municipal dispensou os honorários dos procuradores no Refis. {1}O STF julgou isso inconstitucional.",
+      "props": {
+        "linhas": [
+          "O Refis",
+          "dispensa",
+          "*honorário?*"
+        ]
+      },
+      "sfx": [
+        {
+          "som": "pop",
+          "em": 1
+        }
+      ]
+    },
+    {
+      "tipo": "citacao",
+      "fala": "A OAB levou a lei de Nova Serrana, em Minas, ao STF. {1}Na ADPF 1.341, o Plenário a julgou inconstitucional, por unanimidade.",
+      "props": {
+        "tag": "STF · ADPF 1.341",
+        "ref": "Notícia do STF, sessão virtual encerrada em 10/11/2026",
+        "texto": "Plenário julgou inconstitucional lei de Nova Serrana (MG) que dispensava, no Refis, os honorários sucumbenciais dos procuradores municipais.",
+        "destaque": "inconstitucional"
+      }
+    },
+    {
+      "tipo": "passos",
+      "fala": "{1}O Refis dispensava os honorários de sucumbência dos procuradores. {2}A OAB disse que honorário segue a lei federal. {3}O relator concordou: isso invade a competência privativa da União.",
+      "props": {
+        "tag": "O raciocínio",
+        "titulo": "Os fundamentos",
+        "passos": [
+          {
+            "titulo": "O Refis",
+            "texto": "dispensava os honorários de sucumbência dos procuradores"
+          },
+          {
+            "titulo": "A OAB",
+            "texto": "segue a lei federal, Estatuto e CPC"
+          },
+          {
+            "titulo": "O relator",
+            "texto": "invade a competência privativa da União"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "lista",
+      "fala": "{1}Processo: ADPF 1.341. {2}O relator é Gilmar Mendes. {3}Votação: unânime.",
+      "props": {
+        "tag": "Ficha da decisão",
+        "titulo": "Anote",
+        "icone": "check",
+        "itens": [
+          "Processo: ADPF 1.341",
+          "Relator: Gilmar Mendes",
+          "Votação: unânime"
+        ]
+      }
+    },
+    {
+      "tipo": "cta",
+      "fala": "Salva esse vídeo para consultar depois.",
+      "props": {
+        "titulo": "Salve para consultar a ADPF 1.341",
+        "sub": "STF, honorários de sucumbência",
+        "icone": "salvar"
+      }
+    }
+  ]
+}
