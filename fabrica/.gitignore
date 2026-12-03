@@ -4,3 +4,4 @@ modelos/
 saida/
 public/*/
 !public/sfx/
+__pycache__/
