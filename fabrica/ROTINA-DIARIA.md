@@ -11,7 +11,7 @@ Execução: todo dia, sozinha, sem aprovação do Ivan (decisão dele em 02/12/2
 6. Instale: `cd fabrica && npm ci && pip install -r requirements.txt --break-system-packages`; modelos Kokoro completo (kokoro-v1.0.onnx, 325 MB, e voices.bin) baixam sozinhos na primeira execução do montar.py, das releases do kokoro-onnx no GitHub, para `fabrica/modelos/`. Voz padrão aprovada pelo Ivan: pm_santa. Render em qualidade máxima (PNG, crf 12): leva uns 7 minutos.
 7. `python3 scripts/montar.py ...`, `python3 scripts/conferir.py ... --whisper` (olhar o JPG de quadros: nada fora do retângulo verde, nada cortado), corrigir, `python3 scripts/renderizar.py ...` (uma vez; ele roda o `scripts/qa.py` no fim). Se o QA reprovar, corrija o problema apontado e renderize de novo; se reprovar de novo, NÃO publique e avise o Ivan.
 8. Copie `saida/<slug>.mp4` e `-capa.jpg` para `reels/`, atualize `fabrica/historico.json`, commit e push na `main`. Confirme que a URL raw responde 200 antes de agendar.
-9. `createScheduledPost`: blogId 7404846, Instagram REEL, `videoThumbnailUrl` = capa, `isAiGenerated:true`, data hoje às 12:00 (ou 18:00 se já passou das 11:30) America/Sao_Paulo, autoPublish true, draft false. Hashtags em `firstCommentText`.
+9. `createScheduledPost`: blogId 7404846, Instagram REEL, `videoThumbnailUrl` = capa, `isAiGenerated:true`, data hoje às 10:07 (se já passou das 9:45, agende para daqui a 20 minutos) America/Sao_Paulo, autoPublish true, draft false. Hashtags em `firstCommentText`.
 10. Aviso ao Ivan em 2 linhas: tema, hora, quantos posts restam na cota.
 
 ## Visual
