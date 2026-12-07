@@ -1,0 +1,100 @@
+{
+  "slug": "2026-12-07-adi-7945-icms-produto-local",
+  "formato": "vertical",
+  "fps": 30,
+  "voz": {
+    "motor": "auto",
+    "edge": "pt-BR-AntonioNeural",
+    "kokoro": "pm_santa",
+    "velocidade": 1.07
+  },
+  "musica": {
+    "estilo": "calmo",
+    "volume": 0.28,
+    "seed": 7
+  },
+  "transicao": "slide",
+  "marca": "@atriojur",
+  "legendas": true,
+  "pronuncia": {
+    "ADI": "a dê i",
+    "ICMS": "i cê ême ésse"
+  },
+  "fontes": [
+    "https://noticias.stf.jus.br/postsnoticias/stf-invalida-regras-do-espirito-santo-que-restringiam-beneficios-de-icms-a-produtos-locais/"
+  ],
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "fala": "ICMS menor só para produto local? {1}O STF julgou {2}inconstitucional.",
+      "props": {
+        "linhas": [
+          "ICMS menor",
+          "só para",
+          "*produto local?*"
+        ]
+      },
+      "sfx": [
+        {
+          "som": "pop",
+          "em": 1
+        }
+      ]
+    },
+    {
+      "tipo": "citacao",
+      "fala": "O Solidariedade questionou normas do Espírito Santo. {1}Por maioria, o Plenário do STF invalidou a exigência de produzir ou abater no estado.",
+      "props": {
+        "tag": "STF · ADI 7945",
+        "ref": "Síntese da notícia do STF, sessão virtual encerrada em 30/11",
+        "texto": "A Constituição veda diferença tributária em razão da procedência ou do destino do produto.",
+        "destaque": "procedência"
+      }
+    },
+    {
+      "tipo": "passos",
+      "fala": "{1}A norma reduzia o ICMS de pães, massas e carnes. {2}Só valia se fossem produzidos ou abatidos no estado. {3}Isso discrimina pela procedência.",
+      "props": {
+        "tag": "O raciocínio",
+        "titulo": "Os fundamentos",
+        "passos": [
+          {
+            "titulo": "A regra",
+            "texto": "base do ICMS menor para massas, pães e carnes"
+          },
+          {
+            "titulo": "A condição",
+            "texto": "produzir, abater ou ter o estabelecimento no Espírito Santo"
+          },
+          {
+            "titulo": "O problema",
+            "texto": "discriminação tributária por procedência"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "lista",
+      "fala": "{1}A LC 160 de 2017 e o Convênio 190 resolvem só o vício formal. {2}Não validam violação material. {3}ADI 7945, relator Zanin.",
+      "props": {
+        "tag": "Ficha da decisão",
+        "titulo": "Anote",
+        "icone": "check",
+        "itens": [
+          "LC 160 e Convênio 190: só o vício formal",
+          "Violação material não é validada",
+          "ADI 7945, relator Zanin"
+        ]
+      }
+    },
+    {
+      "tipo": "cta",
+      "fala": "Salva para consultar a ADI 7945.",
+      "props": {
+        "titulo": "Salve para consultar a ADI 7945",
+        "sub": "STF, ICMS e produto local",
+        "icone": "salvar"
+      }
+    }
+  ]
+}
