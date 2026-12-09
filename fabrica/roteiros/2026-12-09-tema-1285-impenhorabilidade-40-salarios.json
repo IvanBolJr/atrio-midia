@@ -1,0 +1,98 @@
+{
+  "slug": "2026-12-09-tema-1285-impenhorabilidade-40-salarios",
+  "formato": "vertical",
+  "fps": 30,
+  "voz": {
+    "motor": "auto",
+    "edge": "pt-BR-AntonioNeural",
+    "kokoro": "pm_santa",
+    "velocidade": 1.07
+  },
+  "musica": {
+    "estilo": "calmo",
+    "volume": 0.28,
+    "seed": 9
+  },
+  "transicao": "slide",
+  "marca": "@atriojur",
+  "legendas": true,
+  "pronuncia": {
+    "STJ": "ésse tê jota"
+  },
+  "fontes": [
+    "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/17112026-Poupanca-usada-como-conta-corrente-nao-afasta-impenhorabilidade--define-Corte-Especial-em-repetitivo.aspx"
+  ],
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "fala": "Bloqueio na conta e na poupança. {1}Até quanto o dinheiro é {2}impenhorável?",
+      "props": {
+        "linhas": [
+          "Penhora na conta.",
+          "Até quanto",
+          "*é protegido?*"
+        ]
+      },
+      "sfx": [
+        {
+          "som": "pop",
+          "em": 1
+        }
+      ]
+    },
+    {
+      "tipo": "citacao",
+      "fala": "O STJ fixou o Tema 1.285. {1}Até 40 salários mínimos são impenhoráveis, mesmo na poupança usada como conta.",
+      "props": {
+        "tag": "STJ · Tema 1.285",
+        "ref": "Síntese da tese, notícia do STJ de 17/11/2026",
+        "texto": "Até 40 salários mínimos são impenhoráveis: na poupança, mesmo usada como conta, e fora dela se forem reserva contínua e duradoura.",
+        "destaque": "Até 40 salários mínimos"
+      }
+    },
+    {
+      "tipo": "comparacao",
+      "fala": "{1}Não protege aplicação de alto risco nem sobras de meses anteriores. {2}Protege a poupança e a reserva duradoura em conta, espécie ou fundo.",
+      "props": {
+        "titulo": "O que *não entra* e o que *entra*",
+        "esquerda": {
+          "titulo": "Fora",
+          "itens": [
+            "Aplicação de alto risco",
+            "Sobras de meses anteriores na conta-corrente"
+          ]
+        },
+        "direita": {
+          "titulo": "Protegido",
+          "itens": [
+            "Poupança, mesmo usada como conta",
+            "Espécie, conta ou fundo: reserva duradoura"
+          ]
+        }
+      }
+    },
+    {
+      "tipo": "lista",
+      "fala": "{1}Fora da poupança, o devedor prova a reserva. {2}Salário do mês pode ser desbloqueado com prova. {3}Tema 1.285.",
+      "props": {
+        "tag": "Ficha da decisão",
+        "titulo": "Anote",
+        "icone": "check",
+        "itens": [
+          "Fora da poupança, o devedor prova a reserva duradoura",
+          "Verba do mês, como salário, pode ser desbloqueada",
+          "STJ, Tema 1.285"
+        ]
+      }
+    },
+    {
+      "tipo": "cta",
+      "fala": "Salva para consultar o Tema 1.285.",
+      "props": {
+        "titulo": "Salve para consultar o Tema 1.285",
+        "sub": "STJ, penhora e conta bancária",
+        "icone": "salvar"
+      }
+    }
+  ]
+}
