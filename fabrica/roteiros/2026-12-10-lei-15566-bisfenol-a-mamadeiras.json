@@ -1,0 +1,89 @@
+{
+  "slug": "2026-12-10-lei-15566-bisfenol-a-mamadeiras",
+  "formato": "vertical",
+  "fps": 30,
+  "voz": {
+    "motor": "auto",
+    "edge": "pt-BR-AntonioNeural",
+    "kokoro": "pm_santa",
+    "velocidade": 1.07
+  },
+  "musica": {
+    "estilo": "calmo",
+    "volume": 0.28,
+    "seed": 11
+  },
+  "transicao": "slide",
+  "marca": "@atriojur",
+  "legendas": true,
+  "pronuncia": {
+    "DOU": "dê ó u",
+    "25-A": "vinte e cinco A"
+  },
+  "fontes": [
+    "https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15566.htm",
+    "https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11265.htm"
+  ],
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "fala": "Nova lei proíbe {1}mamadeira, bico e chupeta com {2}bisfenol A.",
+      "props": {
+        "linhas": [
+          "Nova lei proíbe",
+          "mamadeira com",
+          "*bisfenol A.*"
+        ]
+      },
+      "sfx": [
+        {
+          "som": "pop",
+          "em": 1
+        }
+      ]
+    },
+    {
+      "tipo": "citacao",
+      "fala": "A Lei 15.566 acrescenta o art. 25-A à Lei 11.265. {1}Veda vender ou oferecer, até de graça, mamadeira, bico e chupeta com bisfenol A.",
+      "props": {
+        "tag": "Lei 15.566/2026",
+        "ref": "Síntese do art. 25-A, Lei 11.265/2006",
+        "texto": "Fica vedado vender ou oferecer, até de graça, mamadeiras, bicos e chupetas com bisfenol A na composição.",
+        "destaque": "até de graça"
+      }
+    },
+    {
+      "tipo": "numero",
+      "fala": "A lei passa a valer {1}180 dias após a publicação, no Diário Oficial de 4 de dezembro de 2026.",
+      "props": {
+        "tag": "Vigência",
+        "valor": 180,
+        "sufixo": " dias",
+        "rotulo": "após a publicação (DOU de 4/12/2026)"
+      }
+    },
+    {
+      "tipo": "lista",
+      "fala": "{1}Altera a Lei 11.265, de 2006. {2}Vale para o art. 2º, inciso 6. {3}Infrações: art. 28 e Lei 6.437.",
+      "props": {
+        "tag": "Ficha da lei",
+        "titulo": "Anote",
+        "icone": "check",
+        "itens": [
+          "Altera a Lei 11.265, de 2006",
+          "Mamadeira, bico e chupeta (art. 2º, VI)",
+          "Infrações: art. 28 e Lei 6.437/1977"
+        ]
+      }
+    },
+    {
+      "tipo": "cta",
+      "fala": "Salva para consultar a Lei 15.566.",
+      "props": {
+        "titulo": "Salve a Lei 15.566/2026",
+        "sub": "Bisfenol A em mamadeiras, bicos e chupetas",
+        "icone": "salvar"
+      }
+    }
+  ]
+}
