@@ -1,0 +1,89 @@
+{
+  "slug": "2026-12-11-lei-15579-prescricao-reparacao-civil",
+  "formato": "vertical",
+  "fps": 30,
+  "voz": {
+    "motor": "auto",
+    "edge": "pt-BR-AntonioNeural",
+    "kokoro": "pm_santa",
+    "velocidade": 1.07
+  },
+  "musica": {
+    "estilo": "calmo",
+    "volume": 0.28,
+    "seed": 12
+  },
+  "transicao": "slide",
+  "marca": "@atriojur",
+  "legendas": true,
+  "pronuncia": {
+    "DOU": "dê ó u",
+    "ECA": "ê cê á",
+    "15.579": "quinze mil, quinhentos e setenta e nove"
+  },
+  "fontes": [
+    "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15579.htm"
+  ],
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "fala": "Nova lei fixa {1}20 anos de prazo para {2}reparação civil de vítimas de crimes sexuais na infância.",
+      "props": {
+        "linhas": [
+          "Nova lei: prazo de",
+          "*20 anos*",
+          "na reparação civil"
+        ]
+      },
+      "sfx": [
+        {
+          "som": "pop",
+          "em": 1
+        }
+      ]
+    },
+    {
+      "tipo": "citacao",
+      "fala": "A Lei 15.579 acrescenta o parágrafo 6º ao art. 206 do Código Civil: {1}20 anos para a reparação civil.",
+      "props": {
+        "tag": "Lei 15.579/2026",
+        "ref": "Síntese do art. 206, § 6º, Código Civil",
+        "texto": "A pretensão de reparação civil de crianças e adolescentes vítimas de crimes contra a dignidade sexual prescreve em 20 anos.",
+        "destaque": "20 anos"
+      }
+    },
+    {
+      "tipo": "numero",
+      "fala": "O prazo é de {1}20 anos, e a contagem começa na data em que a vítima completa 18 anos.",
+      "props": {
+        "tag": "Prazo",
+        "valor": 20,
+        "sufixo": " anos",
+        "rotulo": "contados da data em que a vítima completa 18 anos"
+      }
+    },
+    {
+      "tipo": "lista",
+      "fala": "{1}Crimes do Código Penal, do ECA ou de legislação especial. {2}Lei de 9 de dezembro. {3}Vigência imediata.",
+      "props": {
+        "tag": "Ficha da lei",
+        "titulo": "Anote",
+        "icone": "check",
+        "itens": [
+          "Código Penal, ECA ou legislação especial",
+          "Lei de 9/12/2026",
+          "Vigência: publicação (DOU 10/12/2026)"
+        ]
+      }
+    },
+    {
+      "tipo": "cta",
+      "fala": "Salva para consultar a Lei 15.579.",
+      "props": {
+        "titulo": "Salve a Lei 15.579/2026",
+        "sub": "Art. 206, § 6º, do Código Civil",
+        "icone": "salvar"
+      }
+    }
+  ]
+}
