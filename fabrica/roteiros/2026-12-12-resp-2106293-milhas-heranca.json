@@ -1,0 +1,101 @@
+{
+  "slug": "2026-12-12-resp-2106293-milhas-heranca",
+  "formato": "vertical",
+  "fps": 30,
+  "voz": {
+    "motor": "auto",
+    "edge": "pt-BR-AntonioNeural",
+    "kokoro": "pm_santa",
+    "velocidade": 1.07
+  },
+  "musica": {
+    "estilo": "calmo",
+    "volume": 0.28,
+    "seed": 13
+  },
+  "transicao": "slide",
+  "marca": "@atriojur",
+  "legendas": true,
+  "pronuncia": {
+    "STJ": "ésse tê jota",
+    "CDC": "cê dê cê",
+    "REsp": "recurso especial",
+    "2.106.293": "dois milhões, cento e seis mil, duzentos e noventa e três",
+    "913": "novecentos e treze"
+  },
+  "fontes": [
+    "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?aplicacao=informativo&acao=pesquisar&livre=T"
+  ],
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "fala": "O titular morreu. {1}As milhas {2}vão para os herdeiros?",
+      "props": {
+        "linhas": [
+          "O titular morreu.",
+          "As milhas",
+          "*vão para os herdeiros?*"
+        ]
+      },
+      "sfx": [
+        {
+          "som": "pop",
+          "em": 1
+        }
+      ]
+    },
+    {
+      "tipo": "citacao",
+      "fala": "O STJ decidiu que {1}milhas com valor econômico se transmitem aos herdeiros, e é abusiva a cláusula que as cancela com a morte.",
+      "props": {
+        "tag": "STJ · REsp 2.106.293-RS",
+        "ref": "Síntese da decisão, Informativo 913",
+        "texto": "É abusiva, por desvantagem exagerada ao consumidor (art. 51, IV, CDC), a cláusula que cancela as milhas com a morte do titular e veda a transmissão aos herdeiros.",
+        "destaque": "É abusiva"
+      }
+    },
+    {
+      "tipo": "comparacao",
+      "fala": "{1}Embarque prioritário, sala de espera e categoria podem acabar com a morte. {2}Milhas e pontos com valor econômico integram o patrimônio e passam aos herdeiros.",
+      "props": {
+        "titulo": "O que *acaba* e o que *passa*",
+        "esquerda": {
+          "titulo": "Pode acabar",
+          "itens": [
+            "Embarque prioritário e sala de espera",
+            "Categoria ou nível do programa"
+          ]
+        },
+        "direita": {
+          "titulo": "Transmite",
+          "itens": [
+            "Milhas e pontos com valor econômico"
+          ]
+        }
+      }
+    },
+    {
+      "tipo": "lista",
+      "fala": "{1}Terceira Turma, por unanimidade. {2}Julgado em 1º de dezembro de 2026. {3}Informativo 913.",
+      "props": {
+        "tag": "Ficha da decisão",
+        "titulo": "Anote",
+        "icone": "check",
+        "itens": [
+          "STJ, Terceira Turma, unanimidade",
+          "REsp 2.106.293-RS, julgado em 1/12/2026",
+          "Informativo 913, de 9/12/2026"
+        ]
+      }
+    },
+    {
+      "tipo": "cta",
+      "fala": "Salva para consultar o REsp 2.106.293.",
+      "props": {
+        "titulo": "Salve o REsp 2.106.293-RS",
+        "sub": "STJ, milhas e sucessão",
+        "icone": "salvar"
+      }
+    }
+  ]
+}
