@@ -1,0 +1,103 @@
+{
+  "slug": "2026-12-14-resp-2236841-contestacao-tutela",
+  "formato": "vertical",
+  "fps": 30,
+  "voz": {
+    "motor": "auto",
+    "edge": "pt-BR-AntonioNeural",
+    "kokoro": "pm_santa",
+    "velocidade": 1.07
+  },
+  "musica": {
+    "estilo": "calmo",
+    "volume": 0.28,
+    "seed": 14
+  },
+  "transicao": "slide",
+  "marca": "@atriojur",
+  "legendas": true,
+  "pronuncia": {
+    "STJ": "ésse tê jota",
+    "CPC": "cê pê cê",
+    "REsp": "recurso especial",
+    "2.236.841": "dois milhões, duzentos e trinta e seis mil, oitocentos e quarenta e um",
+    "912": "novecentos e doze"
+  },
+  "fontes": [
+    "https://www.stj.jus.br/docs_internet/informativos/PDF/Inf0912.pdf",
+    "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm"
+  ],
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "fala": "Sem recurso, {1}a tutela estabiliza? {2}Se contestou, não.",
+      "props": {
+        "linhas": [
+          "Sem recurso",
+          "a tutela estabiliza?",
+          "*Contestou? Não.*"
+        ]
+      },
+      "sfx": [
+        {
+          "som": "pop",
+          "em": 1
+        }
+      ]
+    },
+    {
+      "tipo": "citacao",
+      "fala": "A Terceira Turma do STJ decidiu que {1}a contestação afasta a estabilização da tutela antecipada antecedente, sem recurso.",
+      "props": {
+        "tag": "STJ · REsp 2.236.841-RS",
+        "ref": "Síntese da tese, Informativo 912",
+        "texto": "Qualquer impugnação à decisão concessiva, inclusive a contestação, afasta a estabilização da tutela antecipada antecedente, sem necessidade de recurso.",
+        "destaque": "inclusive a contestação"
+      }
+    },
+    {
+      "tipo": "comparacao",
+      "fala": "O artigo 304 do CPC liga a estabilidade à falta de recurso. {1}Sem impugnação, a tutela pode estabilizar. {2}Com contestação, não estabiliza.",
+      "props": {
+        "titulo": "Estabiliza ou *não*?",
+        "esquerda": {
+          "titulo": "Réu não reage",
+          "itens": [
+            "Nem recurso, nem contestação",
+            "A tutela pode estabilizar"
+          ]
+        },
+        "direita": {
+          "titulo": "Réu contesta",
+          "itens": [
+            "Mesmo sem recurso",
+            "Não estabiliza"
+          ]
+        }
+      }
+    },
+    {
+      "tipo": "lista",
+      "fala": "{1}Terceira Turma, por unanimidade. {2}Julgado em 20 de outubro de 2026. {3}Informativo 912.",
+      "props": {
+        "tag": "Ficha da decisão",
+        "titulo": "Anote",
+        "icone": "check",
+        "itens": [
+          "STJ, Terceira Turma, unanimidade",
+          "REsp 2.236.841-RS, julgado em 20/10/2026",
+          "Informativo 912, de 1/12/2026"
+        ]
+      }
+    },
+    {
+      "tipo": "cta",
+      "fala": "Salva para consultar o REsp 2.236.841.",
+      "props": {
+        "titulo": "Salve o REsp 2.236.841-RS",
+        "sub": "STJ, art. 304 do CPC",
+        "icone": "salvar"
+      }
+    }
+  ]
+}
