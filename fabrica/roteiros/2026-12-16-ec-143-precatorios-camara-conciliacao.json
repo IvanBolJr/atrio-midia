@@ -1,0 +1,105 @@
+{
+  "slug": "2026-12-16-ec-143-precatorios-camara-conciliacao",
+  "formato": "vertical",
+  "fps": 30,
+  "voz": {
+    "motor": "auto",
+    "edge": "pt-BR-AntonioNeural",
+    "kokoro": "pm_santa",
+    "velocidade": 1.07
+  },
+  "musica": {
+    "estilo": "calmo",
+    "volume": 0.28,
+    "seed": 16
+  },
+  "transicao": "slide",
+  "marca": "@atriojur",
+  "legendas": true,
+  "pronuncia": {
+    "EC": "emenda constitucional",
+    "143": "cento e quarenta e três",
+    "CF": "cê éfe",
+    "DOU": "dê ô u",
+    "Cessionário": "Cessionário,",
+    "cessionário": "cessionário"
+  },
+  "fontes": [
+    "https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm",
+    "https://legis.senado.leg.br/norma/44620375"
+  ],
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "fala": "Precatório de alto valor? {1}Passa por {2}conciliação.",
+      "props": {
+        "linhas": [
+          "Precatório de alto valor",
+          "passa por",
+          "*conciliação*"
+        ]
+      },
+      "sfx": [
+        {
+          "som": "pop",
+          "em": 1
+        }
+      ]
+    },
+    {
+      "tipo": "citacao",
+      "fala": "A EC 143 incluiu o parágrafo 5º-D no artigo 100. {1}Precatório de elevado valor passa por câmara de conciliação.",
+      "props": {
+        "tag": "EC 143/2026 · art. 100, § 5º-D, CF",
+        "ref": "Síntese do dispositivo",
+        "texto": "Os precatórios de elevado valor, definidos em ato do Poder Executivo, são submetidos a câmara de conciliação antes da inclusão no orçamento da União.",
+        "destaque": "câmara de conciliação"
+      }
+    },
+    {
+      "tipo": "passos",
+      "fala": "O parágrafo 5º-E traz o calendário. {1}Até 1º de março, propostas publicadas. {2}Até 30 de junho, conciliação concluída. {3}Sem acordo, vai à proposta orçamentária seguinte.",
+      "props": {
+        "tag": "Art. 100, § 5º-E, CF",
+        "titulo": "O *calendário* da câmara",
+        "passos": [
+          {
+            "titulo": "Até 1º de março",
+            "texto": "Condições uniformes e deságio mínimo por faixa"
+          },
+          {
+            "titulo": "Até 30 de junho",
+            "texto": "Conciliação concluída"
+          },
+          {
+            "titulo": "Sem acordo",
+            "texto": "Vai à proposta orçamentária do exercício seguinte"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "lista",
+      "fala": "{1}Cessionário adere nas mesmas condições. {2}Honorários destacados, só se o titular aderir. {3}Vigência: Diário Oficial de 13 de dezembro.",
+      "props": {
+        "tag": "Atenção, advogado",
+        "titulo": "Anote",
+        "icone": "check",
+        "itens": [
+          "Cessionário adere nas mesmas condições",
+          "Honorários destacados só se o titular aderir",
+          "Vigência: publicação, DOU de 13/12/2026"
+        ]
+      }
+    },
+    {
+      "tipo": "cta",
+      "fala": "Salva o artigo 100, parágrafos 5º-D e 5º-E.",
+      "props": {
+        "titulo": "Salve o art. 100, §§ 5º-D e 5º-E",
+        "sub": "Constituição, EC 143/2026",
+        "icone": "salvar"
+      }
+    }
+  ]
+}
