@@ -1,0 +1,116 @@
+{
+  "slug": "2026-12-17-lei-15587-trafico-animais-silvestres",
+  "formato": "vertical",
+  "fps": 30,
+  "voz": {
+    "motor": "auto",
+    "edge": "pt-BR-AntonioNeural",
+    "kokoro": "pm_santa",
+    "velocidade": 1.07
+  },
+  "musica": {
+    "estilo": "serio",
+    "volume": 0.28,
+    "seed": 17
+  },
+  "transicao": "slide",
+  "marca": "@atriojur",
+  "legendas": true,
+  "pronuncia": {
+    "15.587": "quinze mil quinhentos e oitenta e sete",
+    "9.605": "nove mil seiscentos e cinco",
+    "DOU": "dê ô u"
+  },
+  "fontes": [
+    "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15587.htm",
+    "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/msg/vep/vep-973-26.htm"
+  ],
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "fala": "Tráfico de animais silvestres? {1}Agora tem {2}tipo penal próprio.",
+      "props": {
+        "linhas": [
+          "Tráfico de animais silvestres",
+          "agora tem",
+          "*tipo penal*"
+        ]
+      },
+      "sfx": [
+        {
+          "som": "pop",
+          "em": 1
+        }
+      ]
+    },
+    {
+      "tipo": "citacao",
+      "fala": "A Lei 15.587 criou o artigo 29-A. {1}Vender, transportar ou ter em cativeiro fauna sem autorização é crime.",
+      "props": {
+        "tag": "Lei 15.587/2026 · art. 29-A, Lei 9.605/1998",
+        "ref": "Síntese do dispositivo",
+        "texto": "Vender, transportar, guardar ou ter em cativeiro espécimes da fauna silvestre ou exótica sem permissão, licença ou autorização, ou em desacordo com a obtida, é crime.",
+        "destaque": "sem permissão, licença ou autorização"
+      }
+    },
+    {
+      "tipo": "comparacao",
+      "fala": "{1}No caput: reclusão de dois a cinco anos, e multa. {2}No parágrafo 2º: três a oito anos.",
+      "props": {
+        "titulo": "A *pena* do art. 29-A",
+        "esquerda": {
+          "titulo": "Caput",
+          "itens": [
+            "Reclusão de 2 a 5 anos",
+            "E multa"
+          ]
+        },
+        "direita": {
+          "titulo": "§ 2º (agravada)",
+          "itens": [
+            "Reclusão de 3 a 8 anos",
+            "E multa"
+          ]
+        }
+      }
+    },
+    {
+      "tipo": "lista",
+      "fala": "O parágrafo 2º agrava a pena: {1}espécie ameaçada, {2}lucro, {3}entre estados ou transnacional.",
+      "props": {
+        "tag": "Art. 29-A, § 2º",
+        "titulo": "Pena de *3 a 8 anos* quando",
+        "icone": "check",
+        "itens": [
+          "Espécie rara, endêmica ou ameaçada",
+          "Para obter lucro ou vantagem",
+          "Entre estados da Federação",
+          "Evidências de transnacionalidade"
+        ]
+      }
+    },
+    {
+      "tipo": "lista",
+      "fala": "{1}Houve veto ao parágrafo 4º do artigo 29-A, das práticas culturalmente referenciadas. {2}E ao parágrafo 4º do artigo 32. {3}Vigência: Diário Oficial de 16 de dezembro.",
+      "props": {
+        "tag": "Atenção, advogado",
+        "titulo": "Anote",
+        "icone": "check",
+        "itens": [
+          "Veto: art. 29-A, § 4º",
+          "Veto: art. 32, § 4º",
+          "Vigência: publicação, DOU de 16/12/2026"
+        ]
+      }
+    },
+    {
+      "tipo": "cta",
+      "fala": "Salva o artigo 29-A.",
+      "props": {
+        "titulo": "Salve o art. 29-A da Lei 9.605/1998",
+        "sub": "Lei 15.587/2026",
+        "icone": "salvar"
+      }
+    }
+  ]
+}
