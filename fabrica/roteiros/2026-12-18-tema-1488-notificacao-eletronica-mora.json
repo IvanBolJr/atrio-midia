@@ -1,0 +1,100 @@
+{
+  "slug": "2026-12-18-tema-1488-notificacao-eletronica-mora",
+  "formato": "vertical",
+  "fps": 30,
+  "voz": {
+    "motor": "auto",
+    "edge": "pt-BR-AntonioNeural",
+    "kokoro": "pm_santa",
+    "velocidade": 1.07
+  },
+  "musica": {
+    "estilo": "calmo",
+    "volume": 0.28,
+    "seed": 18
+  },
+  "transicao": "slide",
+  "marca": "@atriojur",
+  "legendas": true,
+  "pronuncia": {
+    "STJ": "ésse tê jota",
+    "1.488": "mil, quatrocentos e oitenta e oito",
+    "911/1969": "novecentos e onze, de mil novecentos e sessenta e nove",
+    "DL": "decreto-lei",
+    "fiduciante": "fiduciânte",
+    "fiduciário": "fiduciário"
+  },
+  "fontes": [
+    "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/17122026-relevancia-notificacao-eletronica-e-valida-para-comprovar-mora-de-devedor-fiduciante--fixa-segunda-secao.aspx"
+  ],
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "fala": "E-mail prova a mora? {1}Do devedor fiduciante, {2}sim, com registro.",
+      "props": {
+        "linhas": [
+          "E-mail prova",
+          "a mora do devedor?",
+          "*Sim, com registro.*"
+        ]
+      },
+      "sfx": [
+        {
+          "som": "pop",
+          "em": 1
+        }
+      ]
+    },
+    {
+      "tipo": "citacao",
+      "fala": "A Segunda Seção do STJ fixou, no Tema 1.488, que a {1}notificação extrajudicial eletrônica é apta a comprovar a mora do devedor fiduciante.",
+      "props": {
+        "tag": "STJ · Tema 1.488",
+        "ref": "Síntese da tese, art. 2º, § 2º, do DL 911/1969",
+        "texto": "A notificação extrajudicial eletrônica é apta a comprovar a mora do devedor fiduciante, se houver envio efetivo ao e-mail indicado por ele.",
+        "destaque": "envio efetivo"
+      }
+    },
+    {
+      "tipo": "lista",
+      "fala": "Os requisitos. {1}Envio ao e-mail indicado pelo devedor. {2}Registro técnico de aceitação pelo sistema de destino. {3}Leitura não precisa ser provada.",
+      "props": {
+        "tag": "Requisitos",
+        "titulo": "Para valer como prova",
+        "icone": "check",
+        "itens": [
+          "E-mail indicado pelo devedor",
+          "Registro técnico de aceitação",
+          "Sem prova de leitura"
+        ]
+      }
+    },
+    {
+      "tipo": "passos",
+      "fala": "Quem prova o quê? {1}Segundo o relator, o credor instrui a inicial com o e-mail e o registro. {2}O devedor demonstra vício concreto no envio ou no registro.",
+      "props": {
+        "tag": "Ônus da prova",
+        "titulo": "Quem *prova* o quê",
+        "passos": [
+          {
+            "titulo": "Credor",
+            "texto": "E-mail e registro de aceitação"
+          },
+          {
+            "titulo": "Devedor",
+            "texto": "Vício concreto no envio"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "cta",
+      "fala": "Salve o Tema 1.488 do STJ.",
+      "props": {
+        "titulo": "Salve o Tema 1.488",
+        "sub": "STJ, Segunda Seção, DL 911/1969",
+        "icone": "salvar"
+      }
+    }
+  ]
+}
