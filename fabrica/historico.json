@@ -1,57 +1,62 @@
 [
- {
-  "data": "2026-12-02",
-  "tema": "STJ Tema 1180 - dupla intimação",
-  "arquivo": "reels/2026-12-02-tema-1180-dupla-intimacao.mp4"
- },
- {
-  "data": "2026-12-03",
-  "tema": "STF ADPF 1341 - honorários sucumbenciais dos procuradores no Refis municipal",
-  "arquivo": "reels/2026-12-03-adpf-1341-honorarios-refis.mp4"
- },
- {
-  "data": "2026-12-07",
-  "tema": "STF ADI 7945 - ICMS: redução de base de cálculo só para produto local (Espírito Santo) é inconstitucional",
-  "arquivo": "reels/2026-12-07-adi-7945-icms-produto-local.mp4"
- },
- {
-  "data": "2026-12-09",
-  "tema": "STJ Tema 1.285 - impenhorabilidade de até 40 salários mínimos (poupança, conta, investimentos)",
-  "arquivo": "reels/2026-12-09-tema-1285-impenhorabilidade-40-salarios.mp4"
- },
- {
-  "data": "2026-12-10",
-  "tema": "Lei 15.566/2026 - proíbe mamadeiras, bicos e chupetas com bisfenol-A (art. 25-A da Lei 11.265/2006; vigência 180 dias após publicação)",
-  "arquivo": "reels/2026-12-10-lei-15566-bisfenol-a-mamadeiras.mp4"
- },
- {
-  "data": "2026-12-11",
-  "tema": "Lei 15.579/2026 - prescrição de 20 anos (art. 206, § 6º do Código Civil) para a reparação civil de crianças e adolescentes vítimas de crimes contra a dignidade sexual; prazo conta dos 18 anos; vigência na publicação (DOU 10/12/2026)",
-  "arquivo": "reels/2026-12-11-lei-15579-prescricao-reparacao-civil.mp4"
- },
- {
-  "data": "2026-12-12",
-  "tema": "STJ REsp 2.106.293-RS (Terceira Turma, 1/12/2026, Informativo 913) - milhas e pontos com valor econômico se transmitem aos herdeiros; é abusiva a cláusula que os cancela com a morte do titular (art. 51, IV, CDC)",
-  "arquivo": "reels/2026-12-12-resp-2106293-milhas-heranca.mp4"
- },
- {
-  "data": "2026-12-14",
-  "tema": "STJ REsp 2.236.841-RS (Terceira Turma, 20/10/2026, Informativo 912) - a contestação afasta a estabilização da tutela antecipada antecedente (art. 304 do CPC), sem necessidade de recurso",
-  "arquivo": "reels/2026-12-14-resp-2236841-contestacao-tutela.mp4"
- },
- {
-  "data": "2026-12-16",
-  "tema": "EC 143/2026 - câmara de conciliação para precatórios de elevado valor (art. 100, §§ 5º-D e 5º-E da CF): propostas até 1º/3, conciliação até 30/6, sem acordo vai à proposta orçamentária do exercício seguinte; cessionário adere nas mesmas condições; honorários destacados só com adesão do titular; vigência na publicação (DOU extra 13/12/2026)",
-  "arquivo": "reels/2026-12-16-ec-143-precatorios-camara-conciliacao.mp4"
- },
- {
-  "data": "2026-12-17",
-  "tema": "Lei 15.587/2026 - tipifica o tráfico de animais silvestres (art. 29-A da Lei 9.605/1998): reclusão de 2 a 5 anos e multa; § 2º agrava para 3 a 8 anos; vetados os §§ 4º dos arts. 29-A e 32; vigência na publicação (DOU 16/12/2026, edição extra)",
-  "arquivo": "reels/2026-12-17-lei-15587-trafico-animais-silvestres.mp4"
- },
- {
-  "data": "2026-12-18",
-  "tema": "STJ Tema 1.488 (Segunda Seção, relevância, REsp 2.162.311) - notificação extrajudicial eletrônica é apta a comprovar a mora do devedor fiduciante (art. 2º, § 2º, DL 911/1969), com envio efetivo ao e-mail indicado pelo devedor e registro técnico de aceitação, sem prova de leitura; devedor demonstra vício concreto; imóveis ficam fora",
-  "arquivo": "reels/2026-12-18-tema-1488-notificacao-eletronica-mora.mp4"
- }
+  {
+    "data": "2026-12-02",
+    "tema": "STJ Tema 1180 - dupla intimação",
+    "arquivo": "reels/2026-12-02-tema-1180-dupla-intimacao.mp4"
+  },
+  {
+    "data": "2026-12-03",
+    "tema": "STF ADPF 1341 - honorários sucumbenciais dos procuradores no Refis municipal",
+    "arquivo": "reels/2026-12-03-adpf-1341-honorarios-refis.mp4"
+  },
+  {
+    "data": "2026-12-07",
+    "tema": "STF ADI 7945 - ICMS: redução de base de cálculo só para produto local (Espírito Santo) é inconstitucional",
+    "arquivo": "reels/2026-12-07-adi-7945-icms-produto-local.mp4"
+  },
+  {
+    "data": "2026-12-09",
+    "tema": "STJ Tema 1.285 - impenhorabilidade de até 40 salários mínimos (poupança, conta, investimentos)",
+    "arquivo": "reels/2026-12-09-tema-1285-impenhorabilidade-40-salarios.mp4"
+  },
+  {
+    "data": "2026-12-10",
+    "tema": "Lei 15.566/2026 - proíbe mamadeiras, bicos e chupetas com bisfenol-A (art. 25-A da Lei 11.265/2006; vigência 180 dias após publicação)",
+    "arquivo": "reels/2026-12-10-lei-15566-bisfenol-a-mamadeiras.mp4"
+  },
+  {
+    "data": "2026-12-11",
+    "tema": "Lei 15.579/2026 - prescrição de 20 anos (art. 206, § 6º do Código Civil) para a reparação civil de crianças e adolescentes vítimas de crimes contra a dignidade sexual; prazo conta dos 18 anos; vigência na publicação (DOU 10/12/2026)",
+    "arquivo": "reels/2026-12-11-lei-15579-prescricao-reparacao-civil.mp4"
+  },
+  {
+    "data": "2026-12-12",
+    "tema": "STJ REsp 2.106.293-RS (Terceira Turma, 1/12/2026, Informativo 913) - milhas e pontos com valor econômico se transmitem aos herdeiros; é abusiva a cláusula que os cancela com a morte do titular (art. 51, IV, CDC)",
+    "arquivo": "reels/2026-12-12-resp-2106293-milhas-heranca.mp4"
+  },
+  {
+    "data": "2026-12-14",
+    "tema": "STJ REsp 2.236.841-RS (Terceira Turma, 20/10/2026, Informativo 912) - a contestação afasta a estabilização da tutela antecipada antecedente (art. 304 do CPC), sem necessidade de recurso",
+    "arquivo": "reels/2026-12-14-resp-2236841-contestacao-tutela.mp4"
+  },
+  {
+    "data": "2026-12-16",
+    "tema": "EC 143/2026 - câmara de conciliação para precatórios de elevado valor (art. 100, §§ 5º-D e 5º-E da CF): propostas até 1º/3, conciliação até 30/6, sem acordo vai à proposta orçamentária do exercício seguinte; cessionário adere nas mesmas condições; honorários destacados só com adesão do titular; vigência na publicação (DOU extra 13/12/2026)",
+    "arquivo": "reels/2026-12-16-ec-143-precatorios-camara-conciliacao.mp4"
+  },
+  {
+    "data": "2026-12-17",
+    "tema": "Lei 15.587/2026 - tipifica o tráfico de animais silvestres (art. 29-A da Lei 9.605/1998): reclusão de 2 a 5 anos e multa; § 2º agrava para 3 a 8 anos; vetados os §§ 4º dos arts. 29-A e 32; vigência na publicação (DOU 16/12/2026, edição extra)",
+    "arquivo": "reels/2026-12-17-lei-15587-trafico-animais-silvestres.mp4"
+  },
+  {
+    "data": "2026-12-18",
+    "tema": "STJ Tema 1.488 (Segunda Seção, relevância, REsp 2.162.311) - notificação extrajudicial eletrônica é apta a comprovar a mora do devedor fiduciante (art. 2º, § 2º, DL 911/1969), com envio efetivo ao e-mail indicado pelo devedor e registro técnico de aceitação, sem prova de leitura; devedor demonstra vício concreto; imóveis ficam fora",
+    "arquivo": "reels/2026-12-18-tema-1488-notificacao-eletronica-mora.mp4"
+  },
+  {
+    "data": "2026-12-19",
+    "tema": "STJ Tema 1.370 (Primeira Seção, 3/12/2026, Informativo 914, REsp 2.205.049-RS, 2.178.138-SC e 2.225.369-RS) - o prazo decadencial para revisar o ato de concessão de benefício previdenciário é único, de 10 anos, contado do dia 1º do mês seguinte ao do recebimento da primeira prestação (art. 103 da Lei 8.213/1991, redação da Lei 10.839/2004); o pedido de revisão na via administrativa não suspende, não interrompe nem renova o prazo",
+    "arquivo": "reels/2026-12-19-tema-1370-decadencia-revisao-beneficio.mp4"
+  }
 ]

@@ -1,0 +1,93 @@
+{
+  "slug": "2026-12-19-tema-1370-decadencia-revisao-beneficio",
+  "formato": "vertical",
+  "fps": 30,
+  "voz": {
+    "motor": "auto",
+    "edge": "pt-BR-AntonioNeural",
+    "kokoro": "pm_santa",
+    "velocidade": 1.07
+  },
+  "musica": {
+    "estilo": "calmo",
+    "volume": 0.28,
+    "seed": 19
+  },
+  "transicao": "slide",
+  "marca": "@atriojur",
+  "legendas": true,
+  "pronuncia": {
+    "STJ": "ésse tê jota",
+    "INSS": "ínesse",
+    "1.370": "mil, trezentos e setenta",
+    "8.213/1991": "oito mil duzentos e treze, de mil novecentos e noventa e um",
+    "art.": "artigo",
+    "103": "cento e três"
+  },
+  "fontes": [
+    "https://www.stj.jus.br/docs_internet/informativos/PDF/Inf0914.pdf"
+  ],
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "fala": "Pedir revisão ao INSS {1}renova {2}o prazo? Para o STJ, {3}não.",
+      "props": {
+        "linhas": [
+          "Pedir ao INSS",
+          "renova",
+          "o prazo?",
+          "*Não.*"
+        ]
+      },
+      "sfx": [
+        {
+          "som": "pop",
+          "em": 3
+        }
+      ]
+    },
+    {
+      "tipo": "citacao",
+      "fala": "No Tema 1.370, a Primeira Seção do STJ decidiu que {1}o prazo decadencial para revisar o ato de concessão de benefício previdenciário é único.",
+      "props": {
+        "tag": "STJ · Tema 1.370",
+        "ref": "Síntese da tese, art. 103 da Lei 8.213/1991",
+        "texto": "O prazo decadencial para revisar o ato de concessão de benefício previdenciário é único.",
+        "destaque": "é único"
+      }
+    },
+    {
+      "tipo": "numero",
+      "fala": "{1}São 10 anos, contados do dia primeiro do mês seguinte ao do recebimento da primeira prestação.",
+      "props": {
+        "tag": "Prazo",
+        "valor": 10,
+        "sufixo": " anos",
+        "rotulo": "do dia 1º do mês seguinte ao recebimento da 1ª prestação"
+      }
+    },
+    {
+      "tipo": "lista",
+      "fala": "O pedido de revisão na via administrativa {1}não suspende o prazo, {2}não interrompe, {3}e não renova.",
+      "props": {
+        "tag": "Pedido administrativo",
+        "titulo": "O pedido de revisão",
+        "icone": "x",
+        "itens": [
+          "Não suspende",
+          "Não interrompe",
+          "Não renova"
+        ]
+      }
+    },
+    {
+      "tipo": "cta",
+      "fala": "Salve o Tema 1.370 do STJ.",
+      "props": {
+        "titulo": "Salve o Tema 1.370",
+        "sub": "STJ, Primeira Seção, art. 103 da Lei 8.213/1991",
+        "icone": "salvar"
+      }
+    }
+  ]
+}
